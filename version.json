@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "4.0",
-  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v4.0.apk",
-  "sha256": "7d73ab75aa485864c6a0f10e7cab99b38d267255a464f57e099862b0c8ca3fbd",
-  "size": 367176,
+  "versionCode": 12,
+  "versionName": "4.1",
+  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v4.1.apk",
+  "sha256": "1779b7fcda34e7d9f4b7baa049c694b066a3ec14100783abbc0f78681ddaacd2",
+  "size": 371272,
   "mandatory": true,
-  "notes": "الإصدار 4.0 الاحترافي: إدارة الجلسات والموافقة قبل الدخول، قفل PIN، طرد الأجهزة، مؤقّت خمول، رفع مجزّأ قابل للاستكمال، اكتشاف mDNS، سجل نقل دائم، أيقونة تكيفية، وGitHub Actions CI."
+  "notes": "الإصدار 4.1: فصل واضح بين وضع الإرسال ووضع الاستقبال، وتنزيل تلقائي لكل ملف منفرد مباشرةً بدون ملف ZIP."
 }
