@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "4.1",
-  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v4.1.apk",
-  "sha256": "1779b7fcda34e7d9f4b7baa049c694b066a3ec14100783abbc0f78681ddaacd2",
-  "size": 371272,
+  "versionCode": 13,
+  "versionName": "4.2",
+  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v4.2.apk",
+  "sha256": "4e055dc5a121713de84400d31c01acb640952e1021062c69b53a978eb1394424",
+  "size": 379464,
   "mandatory": true,
-  "notes": "الإصدار 4.1: فصل واضح بين وضع الإرسال ووضع الاستقبال، وتنزيل تلقائي لكل ملف منفرد مباشرةً بدون ملف ZIP."
+  "notes": "الإصدار 4.2: عند الإرسال تختار الملفات وتمسح رمز QR الخاص بالمستقبِل لتُرسل مباشرةً ملف ملف بدون ZIP، وعند الاستقبال يعرض هاتفك رمز QR ليُمسح."
 }
