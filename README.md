@@ -3,5 +3,5 @@
 هذا المستودع مخصّص لنشر ملفات التحديث الرسمية الموقّعة لتطبيق **برق (Barq)** فقط (`version.json` وملفات APK الموقّعة).
 **لا يحتوي هذا المستودع على السورس كود أو مفاتيح التوقيع.**
 
-- أحدث إصدار: **v5.0** (`versionCode 15`)
+- أحدث إصدار: **v5.1** (`versionCode 16`)
 - رابط التحقق للتطبيق: `https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/version.json`

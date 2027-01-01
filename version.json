@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "5.0",
-  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v5.0.apk",
-  "sha256": "1a4966d75e45ec6c9bcd4517af601aabcb1cc4e208ca0e3b03e2e389c037a9b9",
+  "versionCode": 16,
+  "versionName": "5.1",
+  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v5.1.apk",
+  "sha256": "30fe0f2003120a97a8ab8f1f7dbec4c4cf1cf8b94946305045251ebaeb298a37",
   "size": 412232,
   "mandatory": true,
-  "notes": "الإصدار 5.0: نفس آلية LocalSend بالكامل — تشفير HTTPS/TLS ذاتي التوقيع مع تثبيت بصمة SHA-256، اكتشاف تلقائي عبر UDP Multicast (53317)، مصافحة قبول/رفض قبل الاستقبال، اسم مستعار للجهاز، استقبال سريع (Quick Save)، وأجهزة موثوقة ⭐، مع بقاء واجهة الويب وQR والمجلدات وWi-Fi Direct."
+  "notes": "الإصدار 5.1: توافق شامل مع كل الأجهزة (Android + iPhone + Windows + macOS + Linux + أي متصفح) — بث مزدوج UDP Multicast + Broadcast، أيقونات نوع الجهاز (هاتف/كمبيوتر/متصفح)، ودعم كامل لبروتوكول برق المشفّر (HTTPS/TLS) مع تطبيق سطح المكتب ونسخة الآيفون."
 }
