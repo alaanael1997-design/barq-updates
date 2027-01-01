@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "4.3",
-  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v4.3.apk",
-  "sha256": "a028141a03a54185c6616fdc9cd5844c2c5a8aa40881ddc56b573fc887109ee9",
-  "size": 391752,
+  "versionCode": 15,
+  "versionName": "5.0",
+  "downloadUrl": "https://raw.githubusercontent.com/alaanael1997-design/barq-updates/main/releases/barq-v5.0.apk",
+  "sha256": "1a4966d75e45ec6c9bcd4517af601aabcb1cc4e208ca0e3b03e2e389c037a9b9",
+  "size": 412232,
   "mandatory": true,
-  "notes": "الإصدار 4.3: دعم نقل المجلدات الكاملة مع الحفاظ على المجلدات الفرعية (بدون ZIP)، إضافة Wi-Fi Direct مباشر بدون راوتر، وتطوير سجل النقل الدائم ببحث مباشر وإجمالي الحجم وتأكيد قبل المسح."
+  "notes": "الإصدار 5.0: نفس آلية LocalSend بالكامل — تشفير HTTPS/TLS ذاتي التوقيع مع تثبيت بصمة SHA-256، اكتشاف تلقائي عبر UDP Multicast (53317)، مصافحة قبول/رفض قبل الاستقبال، اسم مستعار للجهاز، استقبال سريع (Quick Save)، وأجهزة موثوقة ⭐، مع بقاء واجهة الويب وQR والمجلدات وWi-Fi Direct."
 }
